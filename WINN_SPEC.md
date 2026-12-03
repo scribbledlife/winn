@@ -1,17 +1,17 @@
-# Project Spec: WINN (Native iOS / SwiftUI — iPhone 14)
+# Project Spec: WINN (Native iOS / SwiftUI — iPhone 15 & Older)
 
 ## 1. Overview
-**WINN** is a minimalist, OLED-black pixel-aesthetic iPhone app built to prioritize **sustainable fat loss without needing a home scale** first, and **IB academic execution** second—with zero RPG gimmicks, no XP/levels, and no bloated calorie-counting spreadsheets.
+**WINN** is a minimalist, OLED-black pixel-aesthetic iPhone app built to prioritize **sustainable fat loss without needing a home scale** first, and **focused study execution** second—with zero RPG gimmicks, no XP/levels, and no bloated calorie-counting spreadsheets.
 
-- **User:** 17-year-old IB student on **iPhone 14** (no scale at home).
-- **Primary Priority:** Losing fat consistently via daily execution of 3 Indian-veg home-food rules, quick bedroom/walk movement bursts, and weekly fit/waist check-ins (with optional scale logs when available).
-- **Secondary Priority:** Structured IB study blocks with controlled Break Bank time so studying and fat loss reinforce each other.
+- **Target Users:** Students and builders on **iPhone (iPhone 15 & older)** without a scale at home.
+- **Primary Priority:** Losing fat consistently via daily execution of 3 simple protein/snack/hydration rules, quick bedroom/walk movement bursts, and weekly fit/waist check-ins (with optional scale logs when available).
+- **Secondary Priority:** Structured deep-work study blocks with controlled Break Bank time so studying and fat loss reinforce each other.
 - **AI Coach:** Direct **Gemini API** integration fed with live cut-streak telemetry, daily habit compliance, weekly fit checks, and study load.
 
 ---
 
 ## 2. Aesthetic & Interaction Direction
-- **Device Target:** iPhone 14 (`390×844` pt, standard Notch safe areas, standard Lock Screen notifications).
+- **Device Target:** iPhone 15 & older (`390×844` pt portrait layout, standard Notch/Dynamic Island safe areas, native Lock Screen notifications).
 - **Palette:** Pure `#000000` OLED Black canvas, `#080808` / `#111111` surface cards, `1px` `#222222` crisp borders (`0px` corners), `#FFFFFF` primary text, `#787878` muted labels.
 - **Accents:**
   - `#00FF66` (Pixel Green): Cut streak momentum, 75%+ daily execution, completed rules.

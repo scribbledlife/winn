@@ -2,7 +2,7 @@ import Foundation
 import Security
 
 enum KeychainService {
-    private static let service = "com.mridul.winn"
+    private static let service = "com.scribbledlife.winn"
     private static let geminiKeyAccount = "gemini_api_key"
 
     static func saveGeminiKey(_ key: String) {

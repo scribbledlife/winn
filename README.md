@@ -35,7 +35,7 @@ Most fitness and study trackers fail for two reasons: they rely on bloated RPG g
 | **Taptic Engine & Audio** | `UIImpactFeedbackGenerator` & `UINotificationFeedbackGenerator` paired with subtle system feedback (`HapticsManager.swift`). |
 | **Lock Screen Notifications** | Local `UNUserNotificationCenter` daily habit reminders and timer-completion alerts that fire even when the app is closed (`NotificationManager.swift`). |
 | **Security** | API keys never touch plaintext `UserDefaults`—persisted via Apple's `Security` framework (`KeychainService.swift`). |
-| **Cross-Platform Workflow** | Developed on Windows with a 1:1 **React + Vite** interactive iPhone 14 preview (`preview/`), generated via **XcodeGen** (`ios/project.yml`), and compiled/packaged into `Winn.ipa` via **GitHub Actions (`macos-latest`)**. |
+| **Cross-Platform Workflow** | Built with a 1:1 **React + Vite** interactive iPhone preview (`preview/`), generated via **XcodeGen** (`ios/project.yml`), and compiled/packaged into `Winn.ipa` via **GitHub Actions (`macos-latest`)**. |
 
 ---
 
@@ -56,7 +56,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173/` in your browser (automatically switches between an iPhone 14 desktop frame and full-screen mobile layout).
+Open `http://localhost:5173/` in your browser (automatically switches between an iPhone desktop frame and a full-screen mobile layout).
 
 ### 3. Build Native Xcode Project from Source (macOS)
 
@@ -84,7 +84,7 @@ winn/
 │       ├── Theme/           # OLED pixel theme, button styles & Canvas pixel icons
 │       ├── Views/           # TodayView, FocusView, CoachView, SheetsView, ContentView
 │       └── Resources/       # Bundled Silkscreen fonts & Asset Catalog (AppIcon, LaunchBlack)
-├── preview/                 # 1:1 React + Vite interactive iPhone 14 web prototype
+├── preview/                 # 1:1 React + Vite interactive iPhone web prototype
 ├── WINN_SPEC.md             # Product & architecture specification
 └── LICENSE                  # MIT License
 ```
