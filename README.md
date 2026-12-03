@@ -1,4 +1,4 @@
-# WINN — Fat-Loss & IB Execution (iPhone 14)
+# WINN — Self betterment tool (Iphone 15 and older)
 
 **WINN** is an OLED-black pixel-aesthetic iPhone app built around **losing fat without a home scale first** and **IB school execution second**, powered by native iOS Taptic Engine haptics, Lock Screen notifications, and a Gemini 2.5 Flash coach.
 
