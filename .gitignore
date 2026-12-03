@@ -1,0 +1,11 @@
+# Web Preview
+preview/node_modules/
+preview/dist/
+preview/.vite/
+
+# Xcode / macOS build outputs
+ios/build/
+ios/*.xcodeproj/
+ios/Payload/
+ios/*.ipa
+.DS_Store
